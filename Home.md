@@ -13,8 +13,7 @@ Welcome to the bootstrap-resume wiki!
 ![desktop service security offcanvas](https://github.com/akpathak1007/bootstrap-resume/blob/main/screenshoot/desktop_service_security_offcanvas.png?raw=true)
 
 # 5. Desktop service seo offcanvas
-![Desktop service seo offcanvas](https://github.com/akpathak1007/bootstrap-resume/blob/main/screenshoot/
-desktop_service_seo_canvas.png?raw=true)
+![Desktop service seo offcanvas](https://github.com/akpathak1007/bootstrap-resume/blob/main/screenshoot/desktop_service_seo_canvas.png?raw=true)
 
 # 6. Desktop service webdeveloment offcanvas
 ![Desktop service webdeveloment offcanvas](https://github.com/akpathak1007/bootstrap-resume/blob/main/screenshoot/desktop_service_webdevelopment_offcanvas.png?raw=true)
